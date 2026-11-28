@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Castle Defense Red Moon Pack</title>
+<title>Castle Defense: resource pack and server</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Silkscreen&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
@@ -36,6 +36,12 @@ b{color:#fff}
 .note{margin:0;color:var(--muted);font-size:15px;max-width:60ch}
 kbd{font:400 14px var(--body);background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:4px;padding:1px 6px}
 @media (prefers-reduced-motion:no-preference){.moon{animation:glow 4s ease-in-out infinite alternate}@keyframes glow{to{filter:drop-shadow(0 0 40px rgba(232,50,42,.75))}}}
+h2{font:400 clamp(20px,5vw,26px)/1.2 var(--display);margin:8px 0 0;text-align:center;letter-spacing:.02em}
+.ip{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:8px}
+.ip code{font:700 16px/1.3 ui-monospace,Menlo,Consolas,monospace;color:#fff;background:rgba(0,0,0,.35);border:1px solid rgba(232,50,42,.35);border-radius:5px;padding:7px 10px;word-break:break-all}
+.copy{font:700 14px/1 var(--body);color:var(--text);background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:5px;padding:8px 12px;cursor:pointer}
+.copy:hover{background:rgba(255,255,255,.14)}
+.copy:focus-visible{outline:3px solid var(--ember);outline-offset:2px}
 </style>
 </head>
 <body>
@@ -53,6 +59,23 @@ kbd{font:400 14px var(--body);background:rgba(255,255,255,.08);border:1px solid 
     <li><p>Back in Minecraft, click the arrow on <b>Castle-Defense-Resource-Pack</b> to move it to <b>Selected</b>, then click <b>Done</b>.</p></li>
   </ol>
   <p class="note">You only do this once. The pack repaints the full moon, which Castle Defense only shows on Blood Moon nights, gives the boss statues their gray stone look, turns pink concrete powder into reinforced deepslate and five other concrete powder colors into iron gate blocks, and turns acacia wood into ebony. It stays on in your other worlds too, so their full moons turn red, their concrete powder in those colors changes too and their acacia looks like ebony as well; move it back to Available to switch it off. Already have the older Castle-Defense-Blood-Moon pack? This one replaces it, so move the old one back to Available. To check you have the newest, look under the pack’s name in the Resource Packs list: its version should match the one above. Made for Minecraft Java 26.3.</p>
+  <h2>Join the server</h2>
+  <p class="lede">The game runs on one of two computers, so add both addresses. Whichever computer is on is the one you can join.</p>
+  <ol>
+    <li><p>In Minecraft (Java Edition 26.3), click <b>Multiplayer → Add Server</b>.</p></li>
+    <li><div><p>Set <b>Server Name</b> to <b>Castle Defense 1</b>, paste this into <b>Server Address</b>, then click <b>Done</b>.</p>
+      <div class="ip"><code>traded-right.tun.ply.gg</code><button class="copy" type="button" data-ip="traded-right.tun.ply.gg">Copy</button></div></div></li>
+    <li><div><p>Click <b>Add Server</b> again. Name it <b>Castle Defense 2</b>, paste this address, then click <b>Done</b>.</p>
+      <div class="ip"><code>molecule-outputs.tun.ply.gg</code><button class="copy" type="button" data-ip="molecule-outputs.tun.ply.gg">Copy</button></div></div></li>
+    <li><p>Play on whichever one shows up with signal bars and a player count. The other one will say <b>Can’t connect to server</b>; that just means that computer is off.</p></li>
+  </ol>
+  <p class="note">You only add the two servers once; after that, just open Multiplayer and pick the one that’s showing. Install the resource pack above first, so the moon, statues, forge and gates look right.</p>
 </main>
+<script>
+document.querySelectorAll('.copy').forEach(function(b){b.addEventListener('click',function(){
+  var ip=b.getAttribute('data-ip'), done=function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1500)};
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(ip).then(done,function(){prompt('Copy this address:',ip)})}else{prompt('Copy this address:',ip)}
+})});
+</script>
 </body>
 </html>

@@ -19,3 +19,11 @@ Current version: **1VR7J**, updated Nov 23, 2026.
 When the pack gets a new version, download it again and replace the old zip.
 
 Without the pack the game still works: the moon stays white and the statues show as plain stone.
+
+## Join the server
+
+The game runs on one of two computers, so add both addresses in Minecraft (Java Edition 26.3):
+
+1. **Multiplayer → Add Server.** Name it **Castle Defense 1**, set the address to `traded-right.tun.ply.gg`, and click **Done**.
+2. **Add Server** again. Name it **Castle Defense 2**, set the address to `molecule-outputs.tun.ply.gg`, and click **Done**.
+3. Play on whichever one shows up and connects. The other says *Can't connect to server* when that computer is off.
