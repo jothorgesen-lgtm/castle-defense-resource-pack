@@ -8,7 +8,7 @@ The resource pack for **Castle Defense**, a co-op castle wave-defense minigame f
 
 That link always gives the newest version. No GitHub account needed. There's also a [download page](https://jothorgesen-lgtm.github.io/castle-defense-resource-pack/) with the same link and the install steps.
 
-Current version: **1.10.6**, updated Dec 8, 2026. Flat, vanilla-style icons for the Mayor's Aide and Gatewright shops.
+Current version: **1.10.7**, updated Dec 8, 2026. Flat, vanilla-style icons for the Mayor's Aide and Gatewright shops.
 
 ## Install
 
