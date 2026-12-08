@@ -8,7 +8,7 @@ The resource pack for **Castle Defense**, a co-op castle wave-defense minigame f
 
 That link always gives the newest version. No GitHub account needed. There's also a [download page](https://jothorgesen-lgtm.github.io/castle-defense-resource-pack/) with the same link and the install steps.
 
-Current version: **IOJTS**, updated Dec 6, 2026.
+Current version: **F1ISJ**, updated Dec 7, 2026.
 
 ## Install
 
