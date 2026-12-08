@@ -8,7 +8,7 @@ The resource pack for **Castle Defense**, a co-op castle wave-defense minigame f
 
 That link always gives the newest version. No GitHub account needed. There's also a [download page](https://jothorgesen-lgtm.github.io/castle-defense-resource-pack/) with the same link and the install steps.
 
-Current version: **1.9**, updated Dec 8, 2026. Castle Defense now uses version numbers like Minecraft's; the datapack and this pack share them.
+Current version: **1.9.1**, updated Dec 8, 2026. New looks for every shopkeeper: robes, hats and held items, all in vanilla style.
 
 ## Install
 
