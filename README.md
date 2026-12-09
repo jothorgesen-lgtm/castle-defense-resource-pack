@@ -8,7 +8,7 @@ The resource pack for **Castle Defense**, a co-op castle wave-defense minigame f
 
 That link always gives the newest version. No GitHub account needed. There's also a [download page](https://jothorgesen-lgtm.github.io/castle-defense-resource-pack/) with the same link and the install steps.
 
-Current version: **1.10.11**, updated Dec 8, 2026. The wooden gate (sharpened log tops), new Court Wizard menu icons.
+Current version: **1.10.12**, updated Dec 8, 2026. The wooden gate with flat-cut, bevelled log tops you can walk on, new Court Wizard menu icons.
 
 ## Install
 
