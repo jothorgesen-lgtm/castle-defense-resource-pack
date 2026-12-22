@@ -8,7 +8,7 @@ The resource pack for **Castle Defense**, a co-op castle wave-defense minigame f
 
 That link always gives the newest version. No GitHub account needed. There's also a [download page](https://jothorgesen-lgtm.github.io/castle-defense-resource-pack/) with the same link and the install steps.
 
-Current version: **1.10.31**, updated Dec 22, 2026. Your inventory now has a trash square. New coats for the bosses’ tigers, bone hounds and swamp frogs. Living clouds: soft main clouds, a middle layer of small soft patches, and curved cirrus on top.
+Current version: **1.10.31**, updated Dec 22, 2026. Your inventory now has a trash square. New coats for the bosses’ tigers, bone hounds, swamp frogs and war boars (hoglins wear gold armor). Living clouds: soft main clouds, a middle layer of small soft patches, and curved cirrus on top.
 
 ## Install
 
