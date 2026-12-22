@@ -1,6 +1,6 @@
 # Castle Defense resource pack
 
-The resource pack for **Castle Defense**, a co-op castle wave-defense minigame for Minecraft Java 26.3. It adds the huge red Blood Moon, living clouds that change shape over the day, the gray stone boss statues in the Great Hall, the castle’s block looks (ebony wood, reinforced deepslate, iron gate blocks for each gate upgrade, strongboxes, lecterns in dark oak shelf colours with a shelf built into their back), the 7×3 blacksmith’s forge, the Kennel, the War Room’s 3D event tokens, 3D torches with wall holders (built on [Torches Reimagined](https://modrinth.com/resourcepack/torches-reimagined) by Reijvi, with dark oak handles and a more vanilla-coloured flame), the six layered oval portal swirls for the Seamless Portals datapack, and the Vanilla Tweaks the game uses.
+The resource pack for **Castle Defense**, a co-op castle wave-defense minigame for Minecraft Java 26.3. It adds the huge red Blood Moon, living clouds that change shape over the day, the gray stone boss statues in the Great Hall, the castle’s block looks (ebony wood, reinforced deepslate, 3D iron gates for each gate upgrade, strongboxes, lecterns in dark oak shelf colours with a shelf built into their back), the 7×3 blacksmith’s forge, the Kennel, the War Room’s 3D event tokens, 3D torches with wall holders (built on [Torches Reimagined](https://modrinth.com/resourcepack/torches-reimagined) by Reijvi, with dark oak handles and a more vanilla-coloured flame), the six layered oval portal swirls for the Seamless Portals datapack, and the Vanilla Tweaks the game uses.
 
 ## Download
 
@@ -8,7 +8,7 @@ The resource pack for **Castle Defense**, a co-op castle wave-defense minigame f
 
 That link always gives the newest version. No GitHub account needed. There's also a [download page](https://jothorgesen-lgtm.github.io/castle-defense-resource-pack/) with the same link and the install steps.
 
-Current version: **1.10.31**, updated Dec 22, 2026. Your inventory now has a trash square. New coats for the bosses’ tigers, bone hounds, swamp frogs and war boars (hoglins wear gold armor). Living clouds: soft main clouds, a middle layer of small soft patches, and curved cirrus on top.
+Current version: **1.10.33**, updated Dec 22, 2026. New 3D iron gates, a different one for each gate upgrade. Your inventory now has a trash square. New coats for the bosses’ tigers, bone hounds, swamp frogs and war boars (hoglins wear gold armor). Living clouds: soft main clouds, a middle layer of small soft patches, and curved cirrus on top.
 
 ## Install
 
